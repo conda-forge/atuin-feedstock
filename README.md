@@ -222,4 +222,5 @@ Feedstock Maintainers
 =====================
 
 * [@danielnachun](https://github.com/danielnachun/)
+* [@ravi-arnan](https://github.com/ravi-arnan/)
 
