@@ -1,5 +1,5 @@
 context:
-  version: "18.24.6"
+  version: "18.26.0"
 
 package:
   name: atuin
@@ -7,15 +7,16 @@ package:
 
 source:
   url: https://github.com/atuinsh/atuin/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: fdfcaab891ecc33561372d6763b8c279112a0d10c7ddb3a3b464abe039045423
+  sha256: bf178c386fe6283488578faa8a5c1d30589e781a320577b64cc78c0775156a29
 
 build:
-  number: 1
+  number: 0
   skip: win
 
 requirements:
   build:
     - ${{ compiler('c') }}
+    - ${{ compiler('cxx') }}
     - ${{ stdlib("c") }}
     - ${{ compiler('rust') }}
     - cargo-bundle-licenses
@@ -49,3 +50,4 @@ about:
 extra:
   recipe-maintainers:
     - danielnachun
+    - ravi-arnan
